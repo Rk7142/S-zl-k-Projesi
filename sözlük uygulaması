@@ -1,0 +1,17 @@
+meme_dict = {
+            "CRINGE": "Garip ya da utandırıcı bir şey",
+            "LOL": "Komik bir şeye verilen cevap",
+            "GG" : "İyi Oyundu",
+            "TY" : "Teşekkürler",
+            "AFK" : "Uzun Süre Oyunda aktif olmamak",
+            "HL" : "Merhaba",
+            "BB" :"Baybay"
+            }
+word = input("Anlamadığınız bir kelime yazın (hepsini büyük harflerle yazın!): ")
+if word in meme_dict.keys():
+    # Kelime eşleşiyorsa ne yapmalıyız?
+    print(meme_dict[word])
+else:
+("Bu kelime sözlükte var")
+    # Kelime eşleşmiyors[a ne yapmalıyız?
+    print("Bu kelime henüz sözlüğümüzde yok")
